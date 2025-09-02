@@ -1,0 +1,21 @@
+{
+  "name": "Buffer Overflow Lab",
+  "image": "mcr.microsoft.com/devcontainers/base:bullseye",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {},
+    "ghcr.io/devcontainers/features/common-utils:2": {},
+    "ghcr.io/devcontainers-extra/features/apt-get-packages:1": {
+      "packages": "gdb make gcc-multilib"
+    }
+  },
+   "postCreateCommand": "apt-get update && apt-get install -y gcc-multilib gdb-multiarch make",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.makefile-tools",
+        "ms-vscode.cpptools"
+      ]
+    }
+  },
+  "remoteUser": "root"
+}
